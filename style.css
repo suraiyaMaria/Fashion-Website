@@ -1,0 +1,47 @@
+.slider-img{
+    height: 380px;
+    object-fit: cover;
+}
+
+.carousel-caption{
+    bottom: auto;
+}
+
+#currentDate,
+#currentTime{
+    font-size: 14px;
+}
+
+@media (max-width:768px){
+
+    .slider-img{
+        height: 220px;
+    }
+
+    #currentDate,
+    #currentTime{
+        font-size: 11px;
+    }
+
+    .carousel-caption h1{
+        font-size: 22px;
+    }
+
+    .carousel-caption p{
+        font-size: 13px;
+    }
+}
+
+.category-card{
+    transition: .3s;
+    cursor: pointer;
+}
+
+.category-card img{
+    height:180px;
+    object-fit:cover;
+}
+
+.category-card:hover{
+    transform: translateY(-8px);
+}

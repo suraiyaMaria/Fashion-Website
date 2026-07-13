@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Phobia</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="icon" href="./image/fashionlogo-removebg-preview.png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+
+        <div class="container-fluid px-5">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                <img src="./image/fashionlogo-removebg-preview.png" class="img-fluid me-2" style="width: 100px;"
+                    alt="Logo">
+            </a>
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                Fashion Phobia
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link">New Arrivals</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./lookbook.html" class="nav-link">LookBook</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./coomingsoon.html" class="nav-link">Comming Soon</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Shop All</a></li>
+                            <li><a class="dropdown-item" href="#">Dresses</a></li>
+                            <li><a class="dropdown-item" href="#">Tops</a></li>
+                            <li><a class="dropdown-item" href="#">bottom</a></li>
+                            <li><a class="dropdown-item" href="#">Suits Set</a></li>
+                            <li><a class="dropdown-item" href="#">Shiirt</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./contact.html" class="nav-link">Contact</a>
+                    </li>
+
+                </ul>
+
+                <!-- Right Side Icons -->
+
+                <!-- Right Side Icons -->
+
+                <div class="d-flex align-items-center ms-lg-3">
+
+                    <!-- Search -->
+                    <button class="btn text-white me-2" onclick="openSearch()">
+                        <i class="bi bi-search fs-5"></i>
+                    </button>
+
+                    <!-- Sign In -->
+                    <button class="btn text-white me-2" onclick="loginUser()">
+                        <i class="bi bi-person-circle fs-5"></i>
+                    </button>
+
+                    <!-- Cart -->
+                    <button class="btn text-white position-relative" onclick="showCart()">
+
+                        <i class="bi bi-cart3 fs-5"></i>
+
+                        <span id="cartCount"
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            0
+                        </span>
+
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Slider Start -->
+    <div id="carouselExampleDark" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="./image/Slide11.jpg" class="d-block w-100 slider-img" alt="">
+
+                <div class="position-absolute top-0 start-0 m-3 bg-dark bg-opacity-50 text-white rounded px-3 py-2">
+                    <small id="currentDate" class="d-block fw-semibold"></small>
+                    <small id="currentTime"></small>
+                </div>
+
+                <div class="carousel-caption top-50 translate-middle-y">
+                    <h1 class="display-5 fw-bold bg-dark bg-opacity-50 d-inline-block px-4 py-2 rounded text-white">
+                        Create Your Own Style
+                    </h1>
+
+                    <p class="fs-5 bg-dark bg-opacity-50 d-inline-block px-3 py-2 rounded text-white mt-2">
+                        Wear What Makes You Feel Comfortable & Confident.
+                    </p>
+                </div>
+
+                <div class="carousel-caption top-50 translate-middle-y">
+                    <h1 class="display-5 fw-bold bg-dark bg-opacity-50 d-inline-block px-4 py-2 rounded text-white">
+                        Create Your Own Style
+                    </h1>
+
+                    <p class="fs-5 bg-dark bg-opacity-50 d-inline-block px-3 py-2 rounded text-white mt-2">
+                        Wear What Makes You Feel Comfortable & Confident.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./image/slide12.jpg" class="d-block w-100 slider-img" alt="">
+
+                <div class="carousel-caption top-50 translate-middle-y">
+                    <h1 class="display-5 fw-bold bg-dark bg-opacity-50 d-inline-block px-4 py-2 rounded text-white">
+                        Express Yourself Through Fashion
+                    </h1>
+
+                    <p class="fs-5 bg-dark bg-opacity-50 d-inline-block px-3 py-2 rounded text-white mt-2">
+                        Find the Perfect Style That Fits You.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="./image/slide13.jpg" class="d-block w-100 slider-img" alt="">
+
+                <div class="carousel-caption top-50 translate-middle-y">
+                    <h1 class="display-5 fw-bold bg-dark bg-opacity-50 d-inline-block px-4 py-2 rounded text-white">
+                        Design Your Signature Look
+                    </h1>
+
+                    <p class="fs-5 bg-dark bg-opacity-50 d-inline-block px-3 py-2 rounded text-white mt-2">
+                        Discover the Style That Looks Best on You.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <!-- Live Date & Time -->
+    <div class="container my-4">
+        <div class="card shadow-sm border-0 text-center py-3">
+            <h4 class="fw-bold mb-2" id="currentDate"></h4>
+            <h5 class="text-secondary" id="currentTime"></h5>
+        </div>
+    </div>
+
+    <!-- Slider End -->
+
+    <!-- Categories Start -->
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Shop by Categories</h2>
+            <p class="text-muted">Explore your favorite fashion collections</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card12.jpg" class="card-img-top" alt="Women">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Women</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card11.jpg" class="card-img-top" alt="Men">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Men</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card14.jpg" class="card-img-top" alt="Kids">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Kids</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card15.jpg" class="card-img-top" alt="Shoes">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Shoes</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card14.jpg" class="card-img-top" alt="Bags">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Bags</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="card border-0 shadow-sm text-center category-card">
+                    <img src="./image/card14.jpg" class="card-img-top" alt="Accessories">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-0">Accessories</h6>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Categories End -->
+
+    <!-- Featured Products Start -->
+    <section id="products" class="container py-5">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Featured Products</h2>
+            <p class="text-muted">
+                Explore our latest and best-selling fashion collections.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card border-0 shadow h-100">
+                    <img src="./image/card12.jpg" class="card-img-top" alt="Casual T-Shirt">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Casual T-Shirt</h5>
+                        <p class="text-muted">$29.99</p>
+
+                        <div class="d-flex justify-content-center gap-2">
+                            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#buyNowModal">
+                                Buy Now
+                            </button>
+                            <a href="#" class="btn btn-outline-dark">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card border-0 shadow h-100">
+                    <img src="./image/card13.jpg" class="card-img-top" alt="Denim Jacket">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Denim Jacket</h5>
+                        <p class="text-muted">$59.99</p>
+
+                        <div class="d-flex justify-content-center gap-2">
+                            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#buyNowModal">
+                                Buy Now
+                            </button>
+                            <a href="#" class="btn btn-outline-dark">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card border-0 shadow h-100">
+                    <img src="./image/card14.jpg" class="card-img-top" alt="Sneakers">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">White Sneakers</h5>
+                        <p class="text-muted">$79.99</p>
+
+                        <div class="d-flex justify-content-center gap-2">
+                            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#buyNowModal">
+                                Buy Now
+                            </button>
+                            <a href="#" class="btn btn-outline-dark">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card border-0 shadow h-100">
+                    <img src="./image/card15.jpg" class="card-img-top" alt="Leather Bag">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Leather Bag</h5>
+                        <p class="text-muted">$49.99</p>
+
+                        <div class="d-flex justify-content-center gap-2">
+                            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#buyNowModal">
+                                Buy Now
+                            </button>
+                            <a href="#" class="btn btn-outline-dark">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Featured Products End -->
+
+    <!-- About Us Start -->
+    <section id="about" class="container py-5">
+
+
+        <div class="row align-items-center g-5">
+
+            <!-- Image -->
+            <div class="col-lg-6">
+                <img src="./image/card11.jpg" class="img-fluid rounded-4 shadow w-100" alt="About Us">
+            </div>
+
+            <!-- Content -->
+            <div class="col-lg-6">
+
+                <span class="badge bg-dark fs-6 mb-3">
+                    About Us
+                </span>
+
+                <h2 class="fw-bold mb-3">
+                    Fashion That Defines Your Style
+                </h2>
+
+                <p class="text-secondary">
+                    Welcome to our fashion store, where style meets confidence.
+                    We offer trendy, high-quality clothing and accessories designed
+                    to help you express your unique personality.
+                </p>
+
+                <p class="text-secondary">
+                    Our mission is to make fashion affordable, comfortable, and
+                    accessible for everyone. Discover the latest collections and
+                    create your perfect look with us.
+                </p>
+
+                <!-- Statistics -->
+                <div class="row text-center my-4">
+
+                    <div class="col-4">
+                        <h3 class="fw-bold text-dark">5K+</h3>
+                        <small class="text-muted">Happy Customers</small>
+                    </div>
+
+                    <div class="col-4">
+                        <h3 class="fw-bold text-dark">500+</h3>
+                        <small class="text-muted">Products</small>
+                    </div>
+
+                    <div class="col-4">
+                        <h3 class="fw-bold text-dark">4.9★</h3>
+                        <small class="text-muted">Rating</small>
+                    </div>
+
+                </div>
+
+                <a href="#" class="btn btn-dark px-4 py-2">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- About Us End -->
+
+    <!-- FAQ Start -->
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Frequently Asked Questions</h2>
+            <p class="text-muted">
+                Find answers to the most common questions about our products and services.
+            </p>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqOne">
+                        What payment methods do you accept?
+                    </button>
+                </h2>
+
+                <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        We accept Cash on Delivery, Visa, MasterCard, bKash, Nagad,
+                        and other secure online payment methods.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqTwo">
+                        How long does delivery take?
+                    </button>
+                </h2>
+
+                <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Delivery usually takes 2–5 business days, depending on your
+                        location.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqThree">
+                        Can I return or exchange my order?
+                    </button>
+                </h2>
+
+                <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes. You can request a return or exchange within 7 days if the
+                        product is unused and in its original condition.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqFour">
+                        How can I track my order?
+                    </button>
+                </h2>
+
+                <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        After your order is confirmed, you'll receive a tracking ID via
+                        email or SMS to monitor your shipment.
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faqFive">
+                        How can I contact customer support?
+                    </button>
+                </h2>
+
+                <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can contact us through email, phone, or our Contact Us page.
+                        Our support team is available 24/7 to assist you.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- FAQ End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="fw-bold">Fashion Store</h3>
+                    <p class="text-light">
+                        Discover the latest fashion trends with premium quality,
+                        affordable prices, and timeless style.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-decoration-none text-light">Home</a></li>
+                        <li><a href="#categories" class="text-decoration-none text-light">Categories</a></li>
+                        <li><a href="#about" class="text-decoration-none text-light">About</a></li>
+                        <li><a href="#lookbook" class="text-decoration-none text-light">Lookbook</a></li>
+                        <li><a href="#contact" class="text-decoration-none text-light">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Customer Service</h5>
+
+                    <ul class="list-unstyled">
+                        <li>FAQs</li>
+                        <li>Shipping</li>
+                        <li>Returns</li>
+                        <li>Privacy Policy</li>
+                        <li>Terms & Conditions</li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contact</h5>
+
+                    <p class="mb-2">📍 Dhaka, Bangladesh</p>
+                    <p class="mb-2">📞 +880 1712-345678</p>
+                    <p class="mb-3">📧 support@fashionstore.com</p>
+
+                    <!-- Social Icons -->
+                    <a href="#" class="btn btn-outline-light btn-sm me-2">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-outline-light btn-sm me-2">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-outline-light btn-sm me-2">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" class="btn btn-outline-light btn-sm">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="text-center">
+                <p class="mb-0">
+                    © 2026 Fashion Store. All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+
+    <!-- modal start -->
+
+    <div class="modal fade" id="buyNowModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Confirm Purchase
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <h3>🛍️</h3>
+
+                    <p>
+                        Are you sure you want to buy this product?
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">
+                        Cancel
+                    </button>
+
+                    <button class="btn btn-success" data-bs-dismiss="modal">
+                        Confirm
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- modal end -->
+
+    <!-- bootstrap script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- js link -->
+    <script src="script.js"></script>
+</body>
+
+</html>
